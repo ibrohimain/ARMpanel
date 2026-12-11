@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JPI ARM — Taqdimot</title>
+  <style>
+    :root {
+      --bg: #f3ecdf;
+      --ink: #1b3f34;
+      --muted: #4d5b53;
+      --accent: #8d6418;
+      --card: #fffaf2;
+      --line: #d9d0c2;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink);
+      font-family: "Segoe UI", system-ui, sans-serif; }
+    .deck { height: 100%; display: grid; place-items: center; padding: 24px; }
+    .slide {
+      display: none; width: min(960px, 100%); min-height: min(70vh, 640px);
+      background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+      padding: 40px 44px; box-shadow: 0 10px 40px rgba(27, 63, 52, 0.08);
+    }
+    .slide.active { display: block; }
+    .eyebrow { color: var(--accent); font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; font-size: 13px; }
+    h1 { font-size: clamp(28px, 4vw, 42px); margin: 10px 0 16px; line-height: 1.15; }
+    h2 { font-size: clamp(24px, 3vw, 34px); margin: 8px 0 18px; }
+    p, li { font-size: 18px; line-height: 1.5; color: var(--muted); }
+    ul { padding-left: 1.2em; }
+    li { margin: 0.45em 0; }
+    strong { color: var(--ink); }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 16px; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); color: var(--ink); }
+    th { color: var(--muted); font-weight: 600; font-size: 13px; text-transform: uppercase; }
+    .bar {
+      position: fixed; left: 0; right: 0; bottom: 0; display: flex; gap: 12px; align-items: center;
+      justify-content: space-between; padding: 12px 20px; background: rgba(243, 236, 223, 0.92);
+      border-top: 1px solid var(--line); backdrop-filter: blur(6px);
+    }
+    button {
+      background: var(--ink); color: var(--card); border: 0; border-radius: 10px;
+      padding: 10px 16px; font-size: 15px; cursor: pointer;
+    }
+    button.ghost { background: transparent; color: var(--ink); border: 1px solid var(--line); }
+    .progress { color: var(--muted); font-size: 14px; }
+    code { background: #ebe3d4; padding: 2px 6px; border-radius: 6px; font-size: 0.92em; }
+    .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    @media (max-width: 720px) { .grid2 { grid-template-columns: 1fr; } .slide { padding: 24px; } }
+  </style>
+</head>
+<body>
+  <main class="deck" id="deck">
+    <section class="slide active">
+      <div class="eyebrow">JPI ARM · Taqdimot</div>
+      <h1>Axborot resurs markazi — raqamli platforma</h1>
+      <p>Jizzax politexnika instituti uchun fond, zallar, jamiyat va boshqaruvni birlashtirgan ishlaydigan prototip.</p>
+      <p><strong>Web + User Flutter + Superadmin Flutter + Big BOS</strong></p>
+    </section>
+
+    <section class="slide">
+      <div class="eyebrow">Muammo</div>
+      <h2>Bugungi holat noqulay</h2>
+      <ul>
+        <li>Kitob, zal, tashrif va murojaatlar turli kanallarda</li>
+        <li>Admin tasdiqi va talaba so‘rovi bir joyda emas</li>
+        <li>Inventar / QR nazorati qo‘lda yoki yo‘q</li>
+        <li>Natija: kechikish, yo‘qolgan so‘rov, past shaffoflik</li>
+      </ul>
+    </section>
+
+    <section class="slide">
+      <div class="eyebrow">Yechim</div>
+      <h2>Bitta mantiq — uch mijoz</h2>
+      <table>
+        <thead><tr><th>Mijoz</th><th>Kim</th><th>Manzil</th></tr></thead>
+        <tbody>
+          <tr><td>Web</td><td>Talaba / mehmon</td><td><code>:5173</code></td></tr>
+          <tr><td>User Flutter</td><td>Mobil foydalanuvchi</td><td><code>:5180</code></td></tr>
+          <tr><td>Superadmin</td><td>Kutubxonachi</td><td><code>/boshqaruv</code> + <code>:5181</code></td></tr>
+          <tr><td>Big BOS</td><td>Rahbariyat</td><td><code>/big-bos</code></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="slide">
+      <div class="eyebrow">Foydalanuvchi</div>
+      <h2>Nima qila oladi</h2>
+      <div class="grid2">
+        <ul>
+          <li>Fond katalogi</li>
+          <li>Zal bron (1–2 soat, QR)</li>
+          <li>Jamiyat: like, izoh, PDF→chat</li>
+        </ul>
+        <ul>
+          <li>Profil + yuz tekshiruvi</li>
+          <li>Yangilik / murojaat</li>
+          <li>Ball: bron, tashrif, xarid</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="slide">
+      <div class="eyebrow">Superadmin</div>
+      <h2>Boshqaruv paneli</h2>
+      <ul>
+        <li>Foydalanuvchilar, postlar, fond, ruxsatlar</li>
+        <li>Zallar, yangiliklar, murojaatlar</li>
+        <li>Skaner: tashrif, tarix, qarzdorlik</li>
+        <li>Inventar: <code>ARM-RES</code> QR va joylashuv</li>
+      </ul>
+    </section>
+
+    <section class="slide">
+      <div class="eyebrow">Oqim</div>
+      <h2>Qanday ishlaydi</h2>
+      <p><strong>Ko‘rish → Profil → So‘rov → Admin tasdiq → Xizmat → Skaner / ball</strong></p>
+      <ul>
+        <li>Mehmon katalogni ko‘radi</li>
+        <li>Profil ochilganda karta beriladi</li>
+        <li>Bron/o‘qish/xarid — ruxsatdan keyin</li>
+      </ul>
+    </section>
+
+    <section class="slide">
+      <div class="eyebrow">MVP</div>
+      <h2>Nima tayyor</h2>
+      <ul>
+        <li>Uch ilova ishlaydi</li>
+        <li>Fond–ruxsat–zal–jamiyat–skaner–inventar zanjiri</li>
+        <li>Demo loginlar va admin Flutter mirror</li>
+        <li>UX: lenta detail, ortga navigatsiya</li>
+      </ul>
+    </section>
+
+    <section class="slide">
+      <div class="eyebrow">Zaifliklar</div>
+      <h2>Nimani tuzatamiz</h2>
+      <table>
+        <thead><tr><th>Zaiflik</th><th>Xavf</th></tr></thead>
+        <tbody>
+          <tr><td>Server yo‘q (faqat lokal xotira)</td><td>Ma’lumot yo‘qoladi, sync yo‘q</td></tr>
+          <tr><td>Demo parollar</td><td>Xavfsizlik past</td></tr>
+          <tr><td>To‘lov / fayl ombori yo‘q</td><td>Production to‘liq emas</td></tr>
+          <tr><td>Test va audit kam</td><td>Regressiya xavfi</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="slide">
+      <div class="eyebrow">Texnik vazifa</div>
+      <h2>Keyingi sprintlar</h2>
+      <ul>
+        <li><strong>A:</strong> API + Postgres — yagona manba</li>
+        <li><strong>B:</strong> Auth, hash, RBAC — demo parolsiz</li>
+        <li><strong>C:</strong> Object storage + to‘lov + lokal QR</li>
+        <li><strong>D:</strong> Deploy, backup, monitoring, E2E</li>
+      </ul>
+    </section>
+
+    <section class="slide">
+      <div class="eyebrow">Chaqiriq</div>
+      <h2>So‘rov</h2>
+      <p>Bugun — ishlaydigan ARM prototipi. Ertaga — institut production.</p>
+      <p><strong>Kerak:</strong> server/domen, muddat va mas’ul tasdig‘i.</p>
+      <p>Rahmat. Savollarga ochiqmiz.</p>
+    </section>
+  </main>
+
+  <div class="bar">
+    <button class="ghost" id="prev" type="button">← Oldingi</button>
+    <div class="progress" id="progress">1 / 10</div>
+    <button id="next" type="button">Keyingi →</button>
+  </div>
+
+  <script>
+    const slides = [...document.querySelectorAll('.slide')];
+    let i = 0;
+    const progress = document.getElementById('progress');
+    function show(n) {
+      i = Math.max(0, Math.min(slides.length - 1, n));
+      slides.forEach((s, idx) => s.classList.toggle('active', idx === i));
+      progress.textContent = `${i + 1} / ${slides.length}`;
+    }
+    document.getElementById('prev').onclick = () => show(i - 1);
+    document.getElementById('next').onclick = () => show(i + 1);
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') { e.preventDefault(); show(i + 1); }
+      if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); show(i - 1); }
+      if (e.key === 'Home') show(0);
+      if (e.key === 'End') show(slides.length - 1);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+{
+  "countries": [
+    {
+      "id": "uz",
+      "name": "O'zbekiston",
+      "dial": "+998",
+      "dialEditable": false,
+      "minDigits": 9,
+      "digits": 9,
+      "regions": [
+        {
+          "name": "Jizzax viloyati",
+          "districts": ["Jizzax shahri", "Arnasoy", "Baxmal", "Do'stlik", "Forish", "G'allaorol", "Sharof Rashidov", "Mirzacho'l", "Paxtakor", "Yangiobod", "Zomin", "Zafarobod", "Zarbdor"]
+        },
+        {
+          "name": "Toshkent shahri",
+          "districts": ["Bektemir", "Chilonzor", "Yashnobod", "Mirobod", "Mirzo Ulug'bek", "Sergeli", "Shayxontohur", "Olmazor", "Uchtepa", "Yakkasaroy", "Yunusobod", "Yangihayot"]
+        },
+        {
+          "name": "Andijon viloyati",
+          "districts": ["Andijon shahri", "Andijon tumani", "Asaka", "Baliqchi", "Bo'z", "Buloqboshi", "Izboskan", "Jalaquduq", "Xo'jaobod", "Qo'rg'ontepa", "Marhamat", "Oltinko'l", "Paxtaobod", "Shahrixon", "Ulug'nor"]
+        },
+        {
+          "name": "Buxoro viloyati",
+          "districts": ["Buxoro shahri", "Buxoro tumani", "G'ijduvon", "Jondor", "Kogon shahri", "Kogon tumani", "Qorako'l", "Qorovulbozor", "Olot", "Peshku", "Romitan", "Shofirkon", "Vobkent"]
+        },
+        {
+          "name": "Farg'ona viloyati",
+          "districts": ["Farg'ona shahri", "Farg'ona tumani", "Qo'qon", "Marg'ilon", "Quvasoy", "Beshariq", "Bog'dod", "Buvayda", "Dang'ara", "Furqat", "Oltiariq", "O'zbekiston", "Qo'shtepa", "Quva", "Rishton", "So'x", "Toshloq", "Uchko'prik", "Yozyovon"]
+        },
+        {
+          "name": "Xorazm viloyati",
+          "districts": ["Urganch shahri", "Urganch tumani", "Bog'ot", "Gurlan", "Xonqa", "Hazorasp", "Xiva shahri", "Xiva tumani", "Qo'shko'pir", "Shovot", "Yangiariq", "Yangibozor", "Tuproqqal'a"]
+        },
+        {
+          "name": "Namangan viloyati",
+          "districts": ["Namangan shahri", "Namangan tumani", "Chortoq", "Chust", "Kosonsoy", "Mingbuloq", "Norin", "Pop", "To'raqo'rg'on", "Uchqo'rg'on", "Uychi", "Yangiqo'rg'on", "Davlatobod"]
+        },
+        {
+          "name": "Navoiy viloyati",
+          "districts": ["Navoiy shahri", "Zarafshon", "Karmana", "Konimex", "Navbahor", "Nurota", "Qiziltepa", "Tomdi", "Uchquduq", "Xatirchi"]
+        },
+        {
+          "name": "Qashqadaryo viloyati",
+          "districts": ["Qarshi shahri", "Qarshi tumani", "Chiroqchi", "Dehqonobod", "G'uzor", "Kasbi", "Kitob", "Koson", "Mirishkor", "Muborak", "Nishon", "Shahrisabz shahri", "Yakkabog'", "Qamashi", "Ko'kdala"]
+        },
+        {
+          "name": "Qoraqalpog'iston Respublikasi",
+          "districts": ["Nukus shahri", "Nukus tumani", "Amudaryo", "Beruniy", "Chimboy", "Ellikqal'a", "Kegeyli", "Mo'ynoq", "Qo'ng'irot", "Qorao'zak", "Shumanay", "Taxtako'pir", "To'rtko'l", "Xo'jayli", "Taxiatosh", "Qanliko'l"]
+        },
+        {
+          "name": "Samarqand viloyati",
+          "districts": ["Samarqand shahri", "Samarqand tumani", "Bulung'ur", "Ishtixon", "Jomboy", "Kattaqo'rg'on shahri", "Qo'shrabot", "Narpay", "Nurobod", "Oqdaryo", "Paxtachi", "Payariq", "Pastdarg'om", "Toyloq", "Urgut"]
+        },
+        {
+          "name": "Sirdaryo viloyati",
+          "districts": ["Guliston shahri", "Guliston tumani", "Boyovut", "Xovos", "Mirzaobod", "Oqoltin", "Sardoba", "Sayxunobod", "Sirdaryo tumani", "Yangiyer", "Shirin"]
+        },
+        {
+          "name": "Surxondaryo viloyati",
+          "districts": ["Termiz shahri", "Termiz tumani", "Angor", "Boysun", "Denov", "Jarqo'rg'on", "Qiziriq", "Qumqo'rg'on", "Muzrabot", "Oltinsoy", "Sariosiyo", "Sherobod", "Sho'rchi", "Uzun"]
+        },
+        {
+          "name": "Toshkent viloyati",
+          "districts": ["Nurafshon", "Angren", "Bekobod", "Olmaliq", "Chirchiq", "Ohangaron", "Bekobod tumani", "Bo'ka", "Bo'stonliq", "Chinoz", "Qibray", "Oqqo'rg'on", "Parkent", "Piskent", "Quyi Chirchiq", "O'rta Chirchiq", "Yangiyo'l", "Yuqori Chirchiq", "Zangiota"]
+        }
+      ]
+    },
+    {
+      "id": "kz",
+      "name": "Qozog'iston",
+      "dial": "+7",
+      "dialEditable": false,
+      "minDigits": 10,
+      "digits": 10,
+      "regions": [
+        { "name": "Astana", "districts": [] },
+        { "name": "Almati", "districts": [] },
+        { "name": "Shymkent", "districts": [] },
+        { "name": "Qarag'anda viloyati", "districts": [] },
+        { "name": "Turkiston viloyati", "districts": [] }
+      ]
+    },
+    {
+      "id": "kg",
+      "name": "Qirg'iziston",
+      "dial": "+996",
+      "dialEditable": false,
+      "minDigits": 9,
+      "digits": 9,
+      "regions": [
+        { "name": "Bishkek", "districts": [] },
+        { "name": "Osh", "districts": [] },
+        { "name": "Chuy viloyati", "districts": [] },
+        { "name": "Jalolobod viloyati", "districts": [] }
+      ]
+    },
+    {
+      "id": "tj",
+      "name": "Tojikiston",
+      "dial": "+992",
+      "dialEditable": false,
+      "minDigits": 9,
+      "digits": 9,
+      "regions": [
+        { "name": "Dushanbe", "districts": [] },
+        { "name": "Xujand", "districts": [] },
+        { "name": "Xatlon viloyati", "districts": [] }
+      ]
+    },
+    {
+      "id": "tm",
+      "name": "Turkmaniston",
+      "dial": "+993",
+      "dialEditable": false,
+      "minDigits": 8,
+      "digits": 8,
+      "regions": [
+        { "name": "Ashxobod", "districts": [] },
+        { "name": "Dashoguz", "districts": [] },
+        { "name": "Mary", "districts": [] },
+        { "name": "Turkmanobod", "districts": [] }
+      ]
+    },
+    {
+      "id": "ru",
+      "name": "Rossiya",
+      "dial": "+7",
+      "dialEditable": false,
+      "minDigits": 10,
+      "digits": 10,
+      "regions": null
+    },
+    {
+      "id": "other",
+      "name": "Boshqa davlat",
+      "dial": "+",
+      "dialEditable": true,
+      "minDigits": 6,
+      "digits": 15,
+      "regions": null
+    }
+  ]
+}

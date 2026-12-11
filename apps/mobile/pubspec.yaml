@@ -1,0 +1,29 @@
+name: arm_mobile
+description: Jizzax politexnika instituti Axborot resurs markazi — foydalanuvchi ilovasi
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  go_router: ^14.8.1
+  provider: ^6.1.2
+  shared_preferences: ^2.3.5
+  camera: ^0.11.1
+  google_mlkit_face_detection: ^0.13.1
+  google_fonts: ^6.2.1
+  image: ^4.5.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/geo.json
